@@ -1,0 +1,148 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+background:linear-gradient(135deg,#141e30,#243b55);
+color:white;
+padding:30px;
+gap:20px;
+}
+
+/* buttons top */
+
+#add,
+#show{
+padding:10px 20px;
+border:none;
+border-radius:8px;
+background:#4CAF50;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+margin:5px;
+}
+
+#add:hover,
+#show:hover{
+background:#45a049;
+transform:scale(1.05);
+}
+
+/* task container */
+
+#task{
+width:600px;
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:10px;
+backdrop-filter:blur(10px);
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* question block */
+
+#task div{
+margin-bottom:10px;
+font-size:18px;
+font-weight:bold;
+}
+
+/* options */
+
+label{
+display:block;
+margin-top:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+/* inputs */
+
+input[type="text"]{
+width:250px;
+padding:10px;
+border:none;
+border-radius:8px;
+outline:none;
+font-size:16px;
+margin-top:5px;
+}
+
+input:focus{
+box-shadow:0 0 10px #4CAF50;
+}
+
+/* forms */
+
+#form,
+#Update_form{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:10px;
+display:flex;
+flex-direction:column;
+gap:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* submit buttons */
+
+#submit,
+#btn_update{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+border-radius:8px;
+background:#4CAF50;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+#submit:hover,
+#btn_update:hover{
+background:#45a049;
+transform:scale(1.05);
+}
+
+/* update button */
+
+.Update{
+margin-top:10px;
+padding:6px 15px;
+border:none;
+border-radius:6px;
+background:#2196F3;
+color:white;
+cursor:pointer;
+margin-right:10px;
+}
+
+.Update:hover{
+background:#1976d2;
+}
+
+/* delete button */
+
+.Delete{
+padding:6px 15px;
+border:none;
+border-radius:6px;
+background:#f44336;
+color:white;
+cursor:pointer;
+}
+
+.Delete:hover{
+background:#d32f2f;
+}

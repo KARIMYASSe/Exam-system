@@ -1,0 +1,146 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+
+/* background احترافي */
+
+background:
+radial-gradient(circle at 20% 20%, rgba(0,255,255,0.15), transparent 40%),
+radial-gradient(circle at 80% 80%, rgba(255,0,150,0.15), transparent 40%),
+linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+
+background-size:cover;
+background-attachment:fixed;
+}
+
+/* timer */
+
+#counttime{
+font-size:24px;
+margin-bottom:20px;
+color:#ffd700;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+/* question box */
+
+.task{
+width:500px;
+padding:30px;
+border-radius:18px;
+
+/* glass effect */
+
+background:rgba(30,30,47,0.85);
+backdrop-filter:blur(10px);
+
+box-shadow:
+0 10px 25px rgba(0,0,0,0.6),
+0 0 20px rgba(0,255,255,0.15);
+
+margin-bottom:20px;
+}
+
+.task p{
+font-size:20px;
+margin-bottom:15px;
+}
+
+.task label{
+display:block;
+background:#2c2c44;
+padding:12px;
+margin-bottom:10px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.task label:hover{
+background:#3d3d5c;
+transform:scale(1.03);
+}
+
+.task input{
+margin-right:10px;
+}
+
+/* buttons */
+
+#next,#pervios,#submit{
+border:none;
+padding:10px 18px;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+margin:10px 5px;
+transition:0.3s;
+display:inline-block;
+min-width:100px;
+}
+
+/* colors */
+
+#next{
+background:#4CAF50;
+color:white;
+}
+
+#pervios{
+background:#777;
+color:white;
+}
+
+#submit{
+background:#2196F3;
+color:white;
+}
+
+/* hover animation */
+
+button:hover{
+transform:translateY(-3px) scale(1.05);
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* result popup */
+
+#result{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+color:black;
+padding:30px;
+border-radius:15px;
+width:350px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,0.5);
+display:none;
+animation:popup 0.4s ease;
+}
+
+@keyframes popup{
+from{
+transform:translate(-50%,-60%) scale(0.8);
+opacity:0;
+}
+to{
+transform:translate(-50%,-50%) scale(1);
+opacity:1;
+}
+}

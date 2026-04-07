@@ -1,0 +1,125 @@
+{
+  "exam": [
+    {
+      "id": "2",
+      "questions": "Which keyword creates a block-scoped variable?",
+      "options": [
+        "var",
+        "let",
+        "function",
+        "class"
+      ],
+      "answer": "let"
+    },
+    {
+      "id": "3",
+      "questions": "Which keyword creates a constant that cannot be reassigned?",
+      "options": [
+        "var",
+        "let",
+        "const",
+        "static"
+      ],
+      "answer": "const"
+    },
+    {
+      "id": "4",
+      "questions": "What is the correct way to write a comment in JavaScript?",
+      "options": [
+        "<!-- comment -->",
+        "# comment",
+        "// comment",
+        "** comment **"
+      ],
+      "answer": "// comment"
+    },
+    {
+      "id": "5",
+      "questions": "Which method converts JSON string to a JavaScript object?",
+      "options": [
+        "JSON.parse()",
+        "JSON.stringify()",
+        "parseInt()",
+        "toString()"
+      ],
+      "answer": "JSON.parse()"
+    },
+    {
+      "id": "6",
+      "questions": "Which method converts a JavaScript object to JSON string?",
+      "options": [
+        "JSON.parse()",
+        "JSON.stringify()",
+        "Object.toJSON()",
+        "String.json()"
+      ],
+      "answer": "JSON.stringify()"
+    },
+    {
+      "id": "7",
+      "questions": "Which operator is used for strict equality (value and type)?",
+      "options": [
+        "==",
+        "=",
+        "===",
+        "!=="
+      ],
+      "answer": "==="
+    },
+    {
+      "id": "8",
+      "questions": "What does DOM stand for?",
+      "options": [
+        "Data Object Model",
+        "Document Object Model",
+        "Digital Order Method",
+        "Document Open Mode"
+      ],
+      "answer": "Document Object Model"
+    },
+    {
+      "id": "9",
+      "questions": "Which function prints output to the browser console?",
+      "options": [
+        "print()",
+        "console.log()",
+        "alert()",
+        "document.write()"
+      ],
+      "answer": "console.log()"
+    },
+    {
+      "id": "10",
+      "questions": "Which event happens when a button is clicked?",
+      "options": [
+        "onload",
+        "onclick",
+        "onchange",
+        "onsubmit"
+      ],
+      "answer": "onclick"
+    },
+    {
+      "id": "11",
+      "questions": "what`s meaning of js",
+      "options": [
+        "javascript",
+        "java",
+        "c++",
+        "c#"
+      ],
+      "answer": "javascript"
+    },
+    {
+      "id": "12",
+      "questions": "what`s meaning of js",
+      "options": [
+        "javascript",
+        "java",
+        "c++",
+        "c#"
+      ],
+      "answer": "javascript"
+    }
+  ]
+}
